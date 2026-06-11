@@ -7,7 +7,7 @@ Documentation for Satark AI platform users — organization admins, auditors, an
 
 ## Getting Started (Users)
 
-1. Sign in via the login flow (email OTP or Google OAuth)
+1. Sign in via the login flow (email verification or social login)
 2. Complete profile and organization setup
 3. Verify role-specific navigation and permissions
 4. Connect initial integrations if required by your compliance program
@@ -18,7 +18,7 @@ Documentation for Satark AI platform users — organization admins, auditors, an
 |-------|----------|--------|
 | **Organization Admin** | Org admins | Findings, integrations, compliance dashboards |
 | **Satark Admin** | Platform admins | Frameworks, vendors, CCF, common remediations |
-| **Integrations** | Org admins | Connecting AWS, GitHub, GitLab, etc. |
+| **Integrations** | Org admins | Connecting AWS, GitHub, GitLab, and more |
 | **AI Workflows** | All users | Chat, officer roles, expert escalation |
 | **Troubleshooting** | All users | Common errors and support paths |
 
@@ -26,8 +26,8 @@ Documentation for Satark AI platform users — organization admins, auditors, an
 
 | Role | Access |
 |------|--------|
-| **Satark Admin** | Full platform configuration (`/sa/*`) |
-| **Organization Admin** | Org settings, findings, integrations (`/admin/*`) |
+| **Satark Admin** | Full platform configuration |
+| **Organization Admin** | Organization settings, findings, integrations |
 | **Auditor** | Read-only compliance and audit views |
 | **Partner** | Partner-managed customer organizations |
 

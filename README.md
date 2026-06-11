@@ -1,6 +1,6 @@
 # Satark AI Documentation
 
-Product documentation for [Satark AI](https://github.com/Satark-Dev), built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
+Public product documentation for Satark AI, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/). This site covers product overview, features, integrations, and user guides only.
 
 **Live site:** https://satark-dev.github.io/docs/
 

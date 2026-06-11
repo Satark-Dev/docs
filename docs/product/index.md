@@ -8,7 +8,7 @@ Organizations face fragmented tooling for compliance frameworks, cloud security 
 
 - Track posture across **multiple regulatory frameworks** without duplicating effort
 - Run **continuous security assessments** against cloud and code providers
-- Link **risks, policies, and controls** in a single graph of accountability
+- Link **risks, policies, and controls** in a single view of accountability
 - Get **AI-guided answers** from specialized officer roles
 - Produce **audit-ready activity logs** with sensitive data protected
 
@@ -20,14 +20,14 @@ Manage frameworks such as ISO 27001, SOC 2, GDPR, HIPAA, PCI DSS, NIST CSF, FedR
 
 ### Security Assessment
 
-Automated scanning and ingestion from:
+Automated scanning and continuous monitoring across:
 
 - **Cloud** — AWS, Azure, Kubernetes, MongoDB Atlas
 - **Version control** — GitHub, GitLab, Bitbucket
 - **Vulnerability tools** — Nessus, Qualys, SonarQube, SonarCloud
-- **Prowler** — Industry-standard cloud security scanner
+- **Cloud security scanning** — Industry-standard posture assessments
 
-Findings flow through the **ACE (Automated Compliance Engine)** pipeline, normalized to **OCSF**, and stored per organization.
+Findings are normalized and presented in a unified dashboard for remediation.
 
 ### Risk & Policy
 
@@ -51,7 +51,7 @@ An AI advisor routes questions to the right specialist. Complex issues can escal
 
 ### Multi-Tenant Organizations
 
-Each organization gets an **isolated database** with role-based access:
+Each organization operates in a **fully isolated environment** with role-based access:
 
 - Satark Admin
 - Organization Admin
@@ -66,10 +66,8 @@ Each organization gets an **isolated database** with role-based access:
 | **Compliance manager** | Framework mapping, audit prep |
 | **Org admin** | Integrations, findings remediation |
 | **Satark admin** | Platform configuration, customer onboarding |
-| **Developer** | API integrations, custom checks |
 
 ## Learn More
 
 - [Features detail](features.md)
 - [Integrations catalog](integrations.md)
-- [Architecture](../architecture/overview.md)

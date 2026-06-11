@@ -1,16 +1,16 @@
 # Integrations
 
-Satark AI connects to external security, cloud, and business tools. Credentials are stored in **HashiCorp Vault**; scan results are normalized via **OCSF** and processed by **ACE**.
+Satark AI connects to external security, cloud, and business tools. Organization credentials are stored securely, and findings from all sources are normalized into a single view.
 
 ## Cloud & Infrastructure
 
 | Vendor | Capability |
 |--------|------------|
-| **AWS** | Security scanning via Prowler, knowledge graph |
+| **AWS** | Cloud security scanning and asset mapping |
 | **Azure** | Cloud security assessment |
 | **Kubernetes** | Cluster security checks |
 | **MongoDB Atlas** | Database security posture |
-| **Cloudflare** | Asset graph ingestion |
+| **Cloudflare** | Asset and configuration mapping |
 
 ## Version Control
 
@@ -18,22 +18,22 @@ Satark AI connects to external security, cloud, and business tools. Credentials 
 |--------|----------------|
 | **GitHub** | Branch protection, MFA, code review policies |
 | **GitLab** | Repository security configuration |
-| **Bitbucket** | VCS security posture |
+| **Bitbucket** | Version control security posture |
 
 ## Identity & SSO
 
 | Vendor | Capability |
 |--------|------------|
-| **Okta** | Identity graph, SSO integration |
-| **BoxyHQ Jackson** | SAML/OIDC enterprise SSO |
+| **Okta** | Identity mapping and SSO integration |
+| **Enterprise SSO** | SAML/OIDC single sign-on for organizations |
 
 ## Application Security
 
 | Vendor | Capability |
 |--------|------------|
 | **Snyk** | Dependency and code vulnerability findings |
-| **Checkmarx** | SAST findings ingestion |
-| **SonarQube / SonarCloud** | Code quality and security |
+| **Checkmarx** | Static application security testing results |
+| **SonarQube / SonarCloud** | Code quality and security findings |
 
 ## Vulnerability Management
 
@@ -48,34 +48,29 @@ Satark AI connects to external security, cloud, and business tools. Credentials 
 |--------|------------|
 | **Zscaler** | Security event ingestion |
 | **Trend Micro** | Threat and endpoint data |
-| **CyberArk** | Privileged access (mock-server for dev) |
-| **Jamf** | Device management (mock-server for dev) |
+| **CyberArk** | Privileged access management |
+| **Jamf** | Device management |
 
 ## Threat Feeds
 
 - CISA advisories
-- NIST NVD
+- NIST National Vulnerability Database
 - AlienVault OTX
 
-## Scanning Engine
+## Cloud Security Scanning
 
 | Tool | Role |
 |------|------|
-| **Prowler** | Primary cloud security scanner; CLI wrapper in `apps/prowler` |
+| **Prowler** | Industry-standard cloud security posture assessments |
 
 ## Business Integrations
 
 | Vendor | Purpose |
 |--------|---------|
 | **HubSpot** | CRM data |
-| **Zoho Books** | Billing / finance sync |
-
-## Development Mocks
-
-The `mock-server` app simulates Checkmarx, CyberArk, Jamf, Snyk, Zscaler, and Trend Micro for local development without live credentials.
+| **Zoho Books** | Billing and finance sync |
 
 ## Related
 
-- [ACE application](../apps/ace.md)
-- [Prowler application](../apps/prowler.md)
-- [Architecture — Data & Messaging](../architecture/data-and-messaging.md)
+- [Product overview](index.md)
+- [Features](features.md)

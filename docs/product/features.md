@@ -8,60 +8,60 @@ Detailed breakdown of Satark AI platform features.
 - Common Control Framework (CCF) mapping across frameworks
 - Compliance gap analysis with remediation guidance
 - Policy-to-control mapping and tracking
-- Scheduled gap analysis jobs via cron server
+- Scheduled compliance assessments
 
 ## Findings & Remediation
 
 - Centralized findings dashboard per organization
-- Findings sourced from Prowler scans and third-party tools
-- Common remediation library (Satark Admin managed)
+- Findings from cloud scans and third-party security tools
+- Shared remediation library managed by platform administrators
 - Finding severity, status, and assignment workflows
-- OCSF-normalized security event data
+- Unified security event format across all data sources
 
-## Knowledge Graph (CKG)
+## Asset & Relationship Mapping
 
-- Neo4j-based graph of cloud and identity assets
-- Ingestion from AWS, GitHub, GitLab, Okta, Cloudflare
+- Visual map of cloud and identity assets across your environment
+- Coverage across AWS, GitHub, GitLab, Okta, Cloudflare, and more
 - Supply-chain intelligence enrichment
-- Triggered via Kafka `ckg.ingest` topic
+- Continuous updates as your environment changes
 
 ## Threat Intelligence
 
-- Threat hub for curated threat feeds
-- CISA and other feed ingestion via ACE
-- Scheduled sync via cron jobs
+- Curated threat hub for security teams
+- Integration with industry threat feeds including CISA advisories
+- Automated threat data synchronization
 
 ## Activity Logging & Auditing
 
 - Comprehensive audit trail of user and system actions
-- Automatic masking of sensitive fields in stored logs
-- Dual storage: PostgreSQL (masked) + MongoDB (encrypted raw)
-- Regional log routing per organization
+- Automatic protection of sensitive information in logs
+- Compliance-ready reports for internal and external audits
+- Regional data handling per organization requirements
 
 ## Integrations & Vendors
 
-Satark Admin configures vendor definitions; organizations connect their own credentials (stored in Vault). See [Integrations](integrations.md).
+Platform administrators configure available integrations; each organization connects their own credentials securely. See [Integrations](integrations.md).
 
 ## AI Workflows
 
-- OpenAI-powered chat with organization context
-- Tool calls for policies, compliance status, and search
-- AI invocation logging and usage tracking
-- Scoring and analysis triggers via Kafka
+- AI-powered chat with full organization context
+- Intelligent answers on policies, compliance status, and security posture
+- Usage tracking and accountability for AI-assisted decisions
+- Automated scoring and analysis based on findings and assessments
 
 ## CISO Dashboard
 
-- Executive-level security metrics
+- Executive-level security metrics at a glance
 - Aggregated compliance and risk posture
-- Refreshed on schedule via cron server
+- Regularly refreshed for up-to-date reporting
 
 ## SSO & Identity
 
-- Better Auth with email OTP and Google OAuth
-- Enterprise SSO via BoxyHQ Jackson (SAML/OIDC)
-- Role-based permissions across org and platform scopes
+- Secure sign-in with email verification and social login
+- Enterprise single sign-on (SAML/OIDC) for larger organizations
+- Role-based permissions across organization and platform scopes
 
 ## Scoring
 
-- Automated scoring triggers on findings and AI analysis
-- Queue-based processing for score recalculation
+- Automated posture scoring based on findings and assessments
+- Continuous recalculation as your environment and remediations change
