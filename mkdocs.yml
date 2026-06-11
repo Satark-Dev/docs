@@ -1,0 +1,88 @@
+site_name: Satark AI Documentation
+site_description: Product documentation for Satark AI — autonomous cybersecurity leadership infrastructure.
+site_url: https://satark-dev.github.io/docs/
+repo_url: https://github.com/Satark-Dev/docs
+repo_name: Satark-Dev/docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - getting-started/index.md
+      - Prerequisites: getting-started/prerequisites.md
+      - Local Setup: getting-started/local-setup.md
+  - Product:
+      - product/index.md
+      - Features: product/features.md
+      - Integrations: product/integrations.md
+  - Architecture:
+      - architecture/overview.md
+      - Monorepo: architecture/monorepo.md
+      - Data & Messaging: architecture/data-and-messaging.md
+  - Applications:
+      - apps/index.md
+      - API: apps/api.md
+      - Web: apps/web.md
+      - ACE: apps/ace.md
+      - Queue Workers: apps/queue-workers.md
+      - Prowler: apps/prowler.md
+  - Packages:
+      - packages/index.md
+  - User Guides:
+      - user-guides/index.md
+  - Developer:
+      - developer/index.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Satark-Dev
