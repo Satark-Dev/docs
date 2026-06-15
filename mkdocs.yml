@@ -1,5 +1,5 @@
-site_name: Satark AI Documentation
-site_description: Product documentation for Satark AI — autonomous cybersecurity leadership infrastructure.
+site_name: Satark AI Docs
+site_description: Product documentation for Satark AI — compliance, security, and AI-powered governance.
 site_url: https://satark-dev.github.io/docs/
 repo_url: https://github.com/Satark-Dev/docs
 repo_name: Satark-Dev/docs
@@ -8,53 +8,105 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   language: en
+  custom_dir: overrides
+  logo: assets/logo.png
+  favicon: assets/logo.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
   features:
-    - navigation.tabs
     - navigation.sections
     - navigation.expand
     - navigation.top
     - search.suggest
     - search.highlight
-    - content.code.copy
     - content.action.edit
 
 plugins:
   - search
 
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/search-inline.js
+
+extra:
+  logo_dark: assets/logo-white.png
+  dashboard_url: https://dev.satark.live
+  generator: false
+
 markdown_extensions:
   - admonition
   - pymdownx.details
+  - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
   - tables
   - toc:
       permalink: true
 
 nav:
   - Home: index.md
-  - Product:
-      - product/index.md
-      - Features: product/features.md
-      - Integrations: product/integrations.md
-  - User Guides:
-      - user-guides/index.md
-
-extra:
-  social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/Satark-Dev
+  - Getting Started:
+      - getting-started/index.md
+      - Why Satark AI: getting-started/why-satark.md
+      - Setup Guide: getting-started/setup-guide.md
+      - FAQs: getting-started/faqs.md
+  - Dashboard:
+      - dashboard/index.md
+      - Command Center: dashboard/command-center.md
+      - CISO Dashboard: dashboard/ciso-dashboard.md
+      - CloudSec Insights: dashboard/cloudsec-insights.md
+  - Findings:
+      - findings/index.md
+      - How It Works: findings/how-it-works.md
+      - Common Remediations: findings/common-remediations.md
+      - FAQs: findings/faqs.md
+  - AI Assistant:
+      - ai-assistant/index.md
+      - How It Works: ai-assistant/how-it-works.md
+      - Expert Requests: ai-assistant/expert-requests.md
+  - Compliance:
+      - compliance/index.md
+      - Frameworks & Controls: compliance/frameworks-and-controls.md
+      - Regulatory Defensibility: compliance/regulatory-defensibility.md
+      - Gap Analysis: compliance/gap-analysis.md
+  - Integrations:
+      - integrations/index.md
+      - Supported Vendors: integrations/supported-vendors.md
+      - Trust & Data Handling: integrations/trust-and-data.md
+  - Insights:
+      - insights/index.md
+      - Tool Sprawl Analysis: insights/tool-sprawl.md
+      - Fingerprints: insights/fingerprints.md
+  - Settings:
+      - settings/index.md
+      - Integrations Setup: settings/integrations.md
+      - Members & Organizations: settings/members-and-organizations.md
+      - Zones & Products: settings/zones-and-products.md
+      - Roles & Data Groups: settings/roles-and-data-groups.md
+      - Activity Logs: settings/activity-logs.md
+      - Notifications & Security: settings/notifications-and-security.md
+  - Reference:
+      - glossary.md

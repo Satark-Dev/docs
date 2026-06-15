@@ -1,54 +1,40 @@
-# Satark AI Documentation
+# Satark AI Docs
 
-Public product documentation for Satark AI, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/). This site covers product overview, features, integrations, and user guides only.
+Public product documentation for Satark AI — built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 
 **Live site:** https://satark-dev.github.io/docs/
 
-## Local Development
+## Local preview
 
 ```bash
-# Create virtual environment (recommended)
 python3 -m venv .venv
 source .venv/bin/activate
-
-# Install dependencies
 pip install -r requirements.txt
-
-# Serve locally with live reload
 mkdocs serve
 ```
 
-Open http://127.0.0.1:8000 to preview.
+Open http://127.0.0.1:8000
 
-## Build
+## Structure
 
-```bash
-mkdocs build
-```
+Documentation is organized by product module — inspired by modern SaaS doc sites like [Sprinto Docs](https://docs.sprinto.com/):
 
-Output is written to `site/`.
+- **Getting Started** — Why Satark AI, setup, FAQs
+- **Dashboard** — Command Center, CISO, CloudSec
+- **Findings** — Triage, remediations
+- **AI Assistant** — Mr./Ms. Satark
+- **Compliance** — Frameworks, defensibility, gap analysis
+- **Integrations** — Vendor catalog, trust & data
+- **Insights** — Tool sprawl, fingerprints
+- **Settings** — Org configuration
+- **Glossary** — Key terms
+
+## Theme
+
+Uses the same color tokens as the Satark AI web app (`@satark/ui` globals.css) — teal primary, light mint background, grouped sidebar.
+
+Header includes a **Satark AI Dashboard** button linking to the live app.
 
 ## Deployment
 
-Documentation deploys automatically to GitHub Pages on every push to `main` via `.github/workflows/deploy.yml`.
-
-### First-time GitHub Pages setup
-
-1. Push this repository to `https://github.com/Satark-Dev/docs`
-2. Go to **Settings → Pages**
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**
-4. Push to `main` — the workflow builds and publishes the site
-
-## Project Structure
-
-```
-.
-├── docs/                  # Markdown documentation source
-├── mkdocs.yml             # MkDocs configuration
-├── requirements.txt       # Python dependencies
-└── .github/workflows/     # CI/CD for GitHub Pages
-```
-
-## Contributing
-
-Add or edit Markdown files under `docs/` and update `mkdocs.yml` navigation as needed. Run `mkdocs build --strict` locally before pushing.
+Pushes to `main` deploy automatically via `.github/workflows/deploy.yml` (GitHub Pages).

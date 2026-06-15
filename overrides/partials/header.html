@@ -1,0 +1,44 @@
+{#-
+  Header: logo left · search center · dashboard + theme right
+-#}
+<header class="md-header md-header--shadow satark-header" data-md-component="header">
+  <nav class="md-header__inner satark-header__inner" aria-label="{{ lang.t('header') }}">
+
+    <div class="satark-header__left">
+      <label class="md-header__button md-icon satark-header__drawer" for="__drawer">
+        {% set icon = config.theme.icon.menu or "material/menu" %}
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </label>
+      <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="Satark AI" class="md-header__button md-logo satark-header__logo" aria-label="Satark AI" data-md-component="logo">
+        {% include "partials/logo.html" %}
+      </a>
+    </div>
+
+    <div class="satark-header__center">
+      {% if "material/search" in config.plugins %}
+        {% set search = config.plugins["material/search"] | attr("config") %}
+        {% if search.enabled %}
+          {% include "partials/search.html" %}
+        {% endif %}
+      {% endif %}
+    </div>
+
+    <div class="satark-header__right">
+      {% if config.extra.dashboard_url %}
+        <a href="{{ config.extra.dashboard_url }}" class="satark-dashboard-btn" target="_blank" rel="noopener" title="Open Satark AI Dashboard">
+          <span>Satark AI Dashboard</span>
+          {% include ".icons/material/open-in-new.svg" %}
+        </a>
+      {% endif %}
+      {% if config.theme.palette %}
+        {% if not config.theme.palette is mapping %}
+          {% include "partials/palette.html" %}
+        {% endif %}
+      {% endif %}
+      {% if not config.theme.palette is mapping %}
+        {% include "partials/javascripts/palette.html" %}
+      {% endif %}
+    </div>
+
+  </nav>
+</header>

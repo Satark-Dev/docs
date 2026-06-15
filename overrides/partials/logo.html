@@ -1,0 +1,9 @@
+{#-
+  Single logo — light/dark swap via CSS (one visible at a time)
+-#}
+{% if config.theme.logo %}
+  <img src="{{ config.theme.logo | url }}" alt="Satark AI" class="satark-logo satark-logo--light">
+{% else %}
+  {% set icon = config.theme.icon.logo or "material/library" %}
+  {% include ".icons/" ~ icon ~ ".svg" %}
+{% endif %}
